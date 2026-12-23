@@ -1,0 +1,30 @@
+{
+  "reasoning_steps": [
+    "Input is an email from Neha regarding a shipping issue, categorized as support_email.",
+    "Identified sender as Neha with phone number +91 98201 55410.",
+    "Reference ID found as SHIP-7741.",
+    "Date is unclear in the text ('today?? wait no maybe yesterday idk the exact date'), so document_date is set to null.",
+    "Currency is INR based on the +91 country code, but invoice total is missing.",
+    "Total amount is null because it was not provided.",
+    "Priority is set to high due to 'URGENT' in subject and 'asap' in text.",
+    "Action items: check if credit or refund is owed for box #3 water damage, and call Neha back.",
+    "Missing or unclear fields: document_date, total_amount, invoice total."
+  ],
+  "input_category": "support_email",
+  "sender_or_vendor": "Neha",
+  "contact_email_or_phone": "+91 98201 55410",
+  "document_date": null,
+  "reference_id": "SHIP-7741",
+  "currency": "INR",
+  "line_items": [],
+  "total_amount": null,
+  "priority_or_urgency": "high",
+  "action_items": [
+    "Check if we are owed a credit or refund for water damage on box #3",
+    "Call Neha back at +91 98201 55410"
+  ],
+  "missing_or_unclear_fields": [
+    "document_date",
+    "total_amount"
+  ]
+}

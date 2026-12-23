@@ -1,0 +1,43 @@
+{
+  "reasoning_steps": [
+    "Identified the document as an invoice_or_receipt from METRO COFFEE ROASTERS.",
+    "Extracted vendor name as METRO COFFEE ROASTERS and contact phone as +91 22 4001 9821.",
+    "Extracted document date as 2026-12-23 based on the 'Date: 23-12-2026' field.",
+    "Extracted reference ID as MCR-2026-4812 from the Bill No field.",
+    "Identified currency as INR because 'Rs.' is used on the receipt.",
+    "Extracted three line items: Cold Brew Coffee (Qty 2, Rate 220.00, Amount 440.00), Butter Croissant (Qty 1, Rate 180.00, Amount 180.00), and Margherita Toast (Qty 1, Rate 250.00, Amount 250.00).",
+    "Extracted total amount as 913.50.",
+    "Set priority_or_urgency to not_applicable as this is a standard receipt.",
+    "No action items or missing fields identified."
+  ],
+  "input_category": "invoice_or_receipt",
+  "sender_or_vendor": "METRO COFFEE ROASTERS",
+  "contact_email_or_phone": "+91 22 4001 9821",
+  "document_date": "2026-12-23",
+  "reference_id": "MCR-2026-4812",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Cold Brew Coffee",
+      "quantity": 2.0,
+      "unit_price": 220.0,
+      "amount": 440.0
+    },
+    {
+      "description": "Butter Croissant",
+      "quantity": 1.0,
+      "unit_price": 180.0,
+      "amount": 180.0
+    },
+    {
+      "description": "Margherita Toast",
+      "quantity": 1.0,
+      "unit_price": 250.0,
+      "amount": 250.0
+    }
+  ],
+  "total_amount": 913.5,
+  "priority_or_urgency": "not_applicable",
+  "action_items": [],
+  "missing_or_unclear_fields": []
+}
